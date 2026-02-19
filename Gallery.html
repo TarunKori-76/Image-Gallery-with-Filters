@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="top">
+    <div class="brand">
+      <h1>Image Gallery</h1>
+      <p>Search • Category Filter • Modal Preview</p>
+    </div>
+
+    <div class="search-wrap">
+      <input id="searchInput" type="text" placeholder="Search images..." />
+    </div>
+  </header>
+
+  <nav class="filters">
+    <button class="chip active" data-cat="all">All</button>
+    <button class="chip" data-cat="nature">Nature</button>
+    <button class="chip" data-cat="city">City</button>
+    <button class="chip" data-cat="animals">Animals</button>
+    <button class="chip" data-cat="people">People</button>
+  </nav>
+
+  <main class="wrap">
+    <div id="grid" class="grid"></div>
+
+    <div id="empty" class="empty hidden">
+      No images found.
+    </div>
+  </main>
+
+  <!-- MODAL PREVIEW -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <button id="closeModal" class="x">✕</button>
+
+      <img id="modalImg" src="" alt="Preview" />
+
+      <div class="modal-info">
+        <h3 id="modalTitle"></h3>
+        <p id="modalMeta"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="foot">
+    Image Gallery • HTML • CSS • JavaScript
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
